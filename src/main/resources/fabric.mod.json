@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "j3rehrb_visuals",
+  "version": "${version}",
+  "name": "J3reHrB Visiuals",
+  "description": "A purple Minecraft visuals menu and customization client mod.",
+  "authors": ["J3reHrB"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.j3rehrb.visuals.J3reHrBVisuals"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
